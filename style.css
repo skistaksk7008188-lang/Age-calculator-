@@ -309,6 +309,19 @@ nav a:hover {
   transform: scale(1.04);
 }
 
+.work-video {
+  height: 240px;
+  background: #050609;
+  overflow: hidden;
+}
+
+.work-video video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
 .work-preview {
   min-height: 240px;
   display: grid;
